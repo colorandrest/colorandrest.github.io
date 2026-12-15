@@ -473,7 +473,7 @@ export const novemberEssay: EssayEntry = {
       type: "photos",
       layout: "inset",
       photos: [
-        { src: "/images/november-lecture.webp", width: 1750, height: 1120, alt: "성서유니온 준회원 훈련에서 색채와 쉼의 열두 작품을 소개하는 강연 현장", caption: "성서유니온 준회원 훈련 · 대전 헬몬 수양관" },
+        { src: "/images/november-lecture.webp?v=2", width: 1536, height: 868, alt: "성서유니온 준회원 훈련에서 색채와 쉼의 열두 작품을 소개하는 강연자와 강연을 듣는 청중", caption: "성서유니온 준회원 훈련 · 대전 헬몬 수양관" },
       ],
     },
   ],

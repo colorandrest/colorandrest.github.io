@@ -2077,8 +2077,14 @@ img {
 }
 
 .article-photos-inset {
-  width: min(84%, 474px);
-  margin-inline: auto;
+  width: min(92%, 648px);
+  margin: clamp(48px, 9vh, 92px) auto clamp(44px, 8vh, 76px);
+}
+
+.article-photos-inset img {
+  aspect-ratio: 320 / 143;
+  object-fit: cover;
+  object-position: center 95%;
 }
 
 .article-photos figcaption,
