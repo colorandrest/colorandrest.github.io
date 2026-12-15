@@ -53,10 +53,7 @@ export default function EssayArticle({ entry }: { entry: EssayEntry }) {
             <p className="eyebrow">ESSAY / {entry.month}</p>
             <span className="article-number" aria-hidden="true">{entry.index}</span>
             <h1>{entry.title}</h1>
-            <p className="article-scripture">
-              {entry.scripture}
-              {entry.date && <> · <time dateTime={entry.date}>{entry.date.replace(/-/g, ".")}</time></>}
-            </p>
+            <p className="article-scripture">{entry.scripture}</p>
             <p className="article-cover-excerpt">{coverExcerpt}</p>
           </div>
           <figure className={`article-hero-image ${entry.coverImage ? "" : "article-hero-placeholder"} ${entry.index === "09" ? "september-cover-image" : ""} ${entry.index === "10" ? "october-cover-image" : ""}`}>
@@ -86,6 +83,13 @@ export default function EssayArticle({ entry }: { entry: EssayEntry }) {
           )}
 
           {entry.blocks.map((block, index) => {
+            if (block.type === "dateline") {
+              return (
+                <time className="article-dateline" dateTime={block.date} key={index}>
+                  {new Date(block.date).toLocaleDateString("ko-KR", { dateStyle: "long", timeZone: "UTC" })}
+                </time>
+              );
+            }
             if (block.type === "photos") {
               return (
                 <div className={`article-photos article-photos-${block.layout}`} key={`photos-${index}`}>

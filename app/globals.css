@@ -2020,6 +2020,15 @@ img {
   line-height: 2.25;
 }
 
+.article-dateline {
+  display: block;
+  color: var(--muted);
+  font-family: "Archive Serif", serif;
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.8;
+  text-align: right;
+}
+
 .article-end-image {
   margin: 13vh auto 10vh;
 }

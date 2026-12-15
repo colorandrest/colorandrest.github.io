@@ -5,6 +5,9 @@ export type EssayBlock = {
   layout: "pair" | "inset" | "wide";
   photos: EssayPhoto[];
 } | {
+  type: "dateline";
+  date: string;
+} | {
   type: "paragraph" | "section" | "quote" | "sourceQuote" | "lines";
   text: string;
 };
@@ -15,7 +18,6 @@ export type EssayEntry = {
   month: string;
   title: string;
   subtitle?: string;
-  date?: string;
   scripture: string;
   excerpt: string;
   guide?: { label?: string; text: string };
@@ -29,10 +31,10 @@ export const colorAndRest: EssayEntry = {
   index: "01",
   month: "JANUARY / 2026",
   title: "색채와 안식",
-  scripture: "창세기 8장-10장",
+  scripture: "창세기 8-10장",
   excerpt: "심판의 수분이 빛과 만나 소망의 무지개를 일구어낸 것은, 우리의 고난과 한계조차 하나님의 영광을 드러내는 통로로 재창조하시겠다는 신실한 의지의 표명이다.",
   guide: {
-    text: "이 글은 성경을 읽으며 색으로 묵상하는 방법에 대한 첫 아이디어를 얻은 기록이다. 창세기 8장-10장의 무지개 약속을 빛과 물, 가시광선과 색채의 관계로 바라본 이 묵상은 이후 ‘색채와 쉼’ 모임을 구상하고 실제로 시작하게 된 계기가 되었다. 아직 모임을 열기 전인 2026년 1월의 글로, 뒤이어 쌓이는 월별 기록을 이해하기 위한 출발점이다.",
+    text: "이 글은 성경을 읽으며 색으로 묵상하는 방법에 대한 첫 아이디어를 얻은 기록이다. 창세기 8-10장의 무지개 약속을 빛과 물, 가시광선과 색채의 관계로 바라본 이 묵상은 이후 ‘색채와 쉼’ 모임을 구상하고 실제로 시작하게 된 계기가 되었다. 아직 모임을 열기 전인 2026년 1월의 글로, 뒤이어 쌓이는 월별 기록을 이해하기 위한 출발점이다.",
   },
   coverImage: { src: "/images/manual-mixing.webp", alt: "서로 다른 색의 물감이 붓끝에서 섞이는 조색 과정", width: 1800, height: 1200 },
   image: { src: "/images/mixing-blue-brushes.webp", alt: "두 개의 붓 사이에서 푸른색과 흰색 물감이 섞이는 조색 과정", width: 1154, height: 1536 },
@@ -148,7 +150,7 @@ export const goshenEssay: EssayEntry = {
   index: "05",
   month: "MAY / 2026",
   title: "고센의 대지",
-  scripture: "창세기 46~47장",
+  scripture: "창세기 46-47장",
   excerpt: "이제 주권적인 보내심을 통해 하나님께서 마련하신 고센 땅을 밟으며 비로소 숨을 깊게 내쉬는 파스텔톤의 이완을 경험한다.",
   coverImage: { src: "/images/exhibition-goshen-main.webp", alt: "고센의 빛과 들판을 그린 작품, 물감과 붓이 놓인 작업 기록", width: 2048, height: 1639 },
   image: { src: "/images/essay-goshen-land-color-v35.webp", alt: "푸른 들판과 황금빛 수평선으로 표현한 고센 땅", width: 2048, height: 1536 },
@@ -231,13 +233,13 @@ export const julyEssay: EssayEntry = {
     { type: "paragraph", text: "시편 9편과 10편에서 시인은 다시 악인들의 행함을 하나님께 아뢰며, 하나님의 질서를 흐트러뜨리는 행위를 바로잡아 달라고 청원한다. 앞선 시편에서는 자신의 아픔에 대한 해소를 구했다면, 이제는 하나님의 공의가 이 땅에 펼쳐지고 혼돈이 질서로 돌아가기를 구한다." },
     { type: "paragraph", text: "처음에는 자신의 아픔에서 시작했지만, 기도의 목적은 하나님 나라의 공의로 넓어진다. 하나님의 위엄과 창조 질서를 바라본 사람은 자신의 문제를 하나님의 더 큰 질서 아래에 옮겨 놓는다. 개인적 사연을 포기하는 것과는 다르다. 개인의 기도가 하나님의 질서 안에 머문다면, 기도는 자연스레 하나님 나라의 질서 회복을 향하고 그 응답은 개인을 넘어 아래로 흘러간다." },
     { type: "paragraph", text: "그래서 가시적이고 빠른 기도 응답은 신앙의 계기가 될 수 있지만, 믿음을 유지하기 위한 필요조건은 아니다. 신앙의 중요한 기준은 하나님을 나의 목적을 위한 수단이 아니라, 그 자체로 예배받으실 분으로 받아들이는 데 있다." },
-    { type: "quote", text: "“여호와여 주의 장막에 머무를 자 누구오며\n주의 성산에 사는 자 누구오니이까\n정직하게 행하며 공의를 실천하며\n그의 마음에 진실을 말하며…”\n(시편 15:1–2)" },
+    { type: "quote", text: "“여호와여 주의 장막에 머무를 자 누구오며\n주의 성산에 사는 자 누구오니이까\n정직하게 행하며 공의를 실천하며\n그의 마음에 진실을 말하며…”\n(시편 15:1-2)" },
     { type: "paragraph", text: "15편에서 정직함으로 번역된 ‘타밈’은 온전함과 완전함의 의미도 담고 있다. 여기서 타밈의 의미는 주어와 문맥에 따라 다르게 해석된다. 하나님이나 하나님의 길을 가리킬 때에는 결핍이 없는 완전함으로, 인간에게 적용될 때는 하나님과의 관계 안에서의 온전함과 정직함으로 해석된다." },
     { type: "paragraph", text: "하나님의 완전함을 인정하며 인간의 온전함을 드러내는 방식은 정직함이다. 시인은 하나님의 완전함 앞에서 자신의 유한함과 부족함을 정직하게 고백한다. 그런 의미에서 성도의 온전함은 스스로의 완전함을 주장하는 데서가 아니라, 자격 없음을 고백하고 하나님과의 관계 안에 서는 데서 시작된다. 그 고백이 하나님과의 관계 안에서 마음과 삶에 찾아오는 평안으로 이어지는 것을 느낀다." },
     { type: "paragraph", text: "이렇게 보면 시편 8편의 찬양에는 인간의 유한함, 하나님의 완전함, 창조의 질서, 인간에게 맡겨진 자리와 정직한 예배자로 살아가려는 방향이 함께 담겨 있다." },
     { type: "paragraph", text: "현실의 어려움은 여전하다. 하나님이 어떤 분이신지를 아는 사람은 그분의 질서를 바라보고, 어려움 가운데에서도 아름다움을 노래한다. 하나님의 말씀으로 세워진 질서는 그 자체로 아름답다. 하나님의 위엄을 바라본 뒤, 오히려 그렇게 찬양이 된다." },
     { type: "paragraph", text: "찬양은 기쁨의 순수한 1차색과 함께 슬픔과 원망의 색채도 품는다. 서로 다른 감정이 하나님을 향한 하나의 고백 안에 함께 머물 때, 찬양의 색채에는 깊이가 더해진다." },
-    { type: "quote", text: "“주의 손가락으로 만드신 주의 하늘과\n주께서 베풀어 두신 달과 별들을 내가 보오니\n사람이 무엇이기에 주께서 그를 생각하시며\n인자가 무엇이기에 주께서 그를 돌보시나이까.”\n(시편 8:3–4)" },
+    { type: "quote", text: "“주의 손가락으로 만드신 주의 하늘과\n주께서 베풀어 두신 달과 별들을 내가 보오니\n사람이 무엇이기에 주께서 그를 생각하시며\n인자가 무엇이기에 주께서 그를 돌보시나이까.”\n(시편 8:3-4)" },
     { type: "paragraph", text: "이제 색을 통해 시인의 마음에 공감해 보려 한다." },
     { type: "paragraph", text: "물기를 머금은 320g 코튼페이퍼 위에 흑청색 물감을 풀면 색이 번지며 깊은 밤하늘과 구름 같은 흐름을 만든다. 완전히 마르기 전에 밝은 청록색을 더해 오로라 같은 흐름을 만든다. 서로의 경계를 지우지 않은 유동적인 색면에는 슬픔과 원망, 공허함이 뒤섞인 내면을 애써 지우지 않겠다는 의지가 담겨 있다." },
     { type: "paragraph", text: "색이 마른 뒤, 그 위에 금빛 물감을 흩뿌려 별과 은하수를 더한다. 색이 번지고 스며드는 과정은 혼재된 내면을, 어둠 위에 내려앉은 금빛 입자는 그 감정을 감싸는 평안과 찬양을 표현한다. 배경의 채도가 낮고 어두울수록 금빛은 더 선명하게 드러난다." },
@@ -253,7 +255,7 @@ export const augustEssay: EssayEntry = {
   month: "AUGUST / 2026",
   title: "푸른 그늘",
   subtitle: "빛의 단서는 그림자에 있다",
-  scripture: "이사야 28–35장",
+  scripture: "이사야 28-35장",
   excerpt: "빛을 이해하려면 오히려 그림자에 질문해야 한다. 함께 머물 수 있는 푸른 그늘을 그려 본다.",
   coverImage: {
     src: "/images/august-cover.webp",
@@ -385,7 +387,7 @@ export const octoberEssay: EssayEntry = {
   index: "10",
   month: "OCTOBER / 2026",
   title: "두 마음의 고향",
-  scripture: "야고보서 1–5장",
+  scripture: "야고보서 1-5장",
   excerpt: "빛을 통해 전해지는 말씀이 아직 설득되지 않은 또 다른 마음을 기다린다.",
   coverImage: {
     src: "/images/october-cover.jpg",
@@ -430,7 +432,6 @@ export const novemberEssay: EssayEntry = {
   title: "돌아오는 편지",
   subtitle: "올해 모임을 마무리하며 · 전시와 달력, 그리고 강연 후기",
   scripture: "고린도후서 5-9장",
-  date: "2026-11-17",
   excerpt: "바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다.",
   coverImage: novemberMixing,
   blocks: [
@@ -440,12 +441,12 @@ export const novemberEssay: EssayEntry = {
       type: "photos",
       layout: "pair",
       photos: [
-        { src: "/images/november-exhibition.webp", width: 1152, height: 1536, alt: "철망에 걸어 둔 그림들과 매거진 QR 안내문", caption: "교회 로비 전시." },
+        { src: "/images/november-exhibition.webp", width: 1152, height: 1536, alt: "철망에 걸어 둔 그림들과 매거진 QR 안내문", caption: "교회 로비 전시" },
         { src: "/images/november-calendar.webp", width: 1536, height: 1152, alt: "색채와 쉼 2026년의 기록이 담긴 마지막 장과 2027년 달력 표지", caption: "2027년 COLOR & REST 달력" },
       ],
     },
     { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 색채와 쉼을 소개할 기회가 있었다." },
-    { type: "paragraph", text: "교회 전시를 하루 앞둔 그날은 대전에서 열린 성서유니온 준회원 훈련 둘째 날이었다. [묵상의 사람들 2 · 묵상을 그리다] 순서를 맡아 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
+    { type: "paragraph", text: "교회 전시를 하루 앞둔 11월 14일은 대전에서 열린 성서유니온 준회원 훈련 둘째 날이었다. [묵상의 사람들 2 · 묵상을 그리다] 순서를 맡아 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
     { type: "paragraph", text: "교회의 클럽 사역에 속한 색채와 쉼은 올해 초 말씀을 묵상하며 시작한 작은 도전이었다. 그렇게 한 해의 활동을 마무리할 무렵, 그 이야기를 더 많은 이들과 나눌 기회가 뜻밖에 주어졌다. 그 과정에서 어떤 인도하심을 느꼈다. 긴장도 되었지만, 묵상을 나눌 수 있음에 설레기도 했다." },
     { type: "paragraph", text: "강연을 준비하며 한 해 동안 색채와 쉼의 바탕이 된 묵상들을 되짚어 보았다." },
     { type: "paragraph", text: "이 글을 쓰는 지금은 고린도후서 5-9장을 묵상하고 있다. 화목과 위로, 나눔으로 이어지는 그 흐름을 따라 올해의 활동을 돌아보았다." },
@@ -469,6 +470,7 @@ export const novemberEssay: EssayEntry = {
     { type: "paragraph", text: "색채와 쉼을 준비하며 평소보다 더 많은 시간을 들여 말씀을 궁금해하고 상상했다. 그 이야기의 정서를 색채학의 관점에서 풀어 갔다. 다음 달에는 어떤 풍경을 그리게 될지, 말씀을 더 기대하게 되었다. 말씀에 집중하는 가운데 예상하지 못한 만남과 도움, 회복과 새로운 비전도 생겨났다." },
     { type: "paragraph", text: "늘 하던 개인 묵상에서 시작된 일이 함께 그리는 공동체 활동으로 이어졌고, 그 경험이 공동체에 대한 묵상으로 내게 돌아왔다." },
     { type: "paragraph", text: "고린도후서 5-9장을 읽으며 하나님께 받은 은혜가 화목과 위로, 나눔과 감사로 이어지는 관계를 생각한다. 올해의 모임을 마무리하고 그 이야기를 전하고 돌아온 지금, 나 또한 위로받고 다른 사람을 위로할 수 있는 사람이 되어 가고 있음을 느낀다. 말씀으로 연결된 공동체가 있음에 하나님께 감사를 전한다." },
+    { type: "dateline", date: "2026-11-17" },
     {
       type: "photos",
       layout: "inset",

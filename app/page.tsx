@@ -66,11 +66,11 @@ const ladderWorks = [
 ] satisfies Work[];
 
 const goshenWorks = [
-  { src: "/images/goshen-1.webp", alt: "류광률님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "류광률", scripture: "창세기 46~47장", verse: { reference: "창세기 46:3", text: "애굽으로 내려가기를 두려워하지 말라." } },
-  { src: "/images/goshen-2-color-v35.webp", alt: "김강산님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김강산", scripture: "창세기 46~47장", verse: { reference: "창세기 46:4", text: "내가 너와 함께 애굽으로 내려가겠고 반드시 너를 인도하여 다시 올라올 것이며." } },
-  { src: "/images/goshen-kim-sunsim.jpg", alt: "김선심님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김선심", scripture: "창세기 46~47장", verse: { reference: "창세기 47:6", text: "애굽 땅이 당신 앞에 있으니 땅의 좋은 곳에 당신의 아버지와 형들이 거주하게 하소서." } },
-  { src: "/images/goshen-4.webp", alt: "김민경님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김민경", scripture: "창세기 46~47장", verse: { reference: "창세기 47:12", text: "요셉이 그의 아버지와 형들과 아버지의 온 집에 그 식구를 따라 먹을 것을 주어 봉양하였더라." } },
-  { src: "/images/goshen-kim-cheonga.jpg", alt: "김청아님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김청아", scripture: "창세기 46~47장", verse: { reference: "창세기 47:27", text: "이스라엘 족속이 애굽 고센 땅에 거주하며 거기서 생업을 얻어 생육하고 번성하였더라." } },
+  { src: "/images/goshen-1.webp", alt: "류광률님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "류광률", scripture: "창세기 46-47장", verse: { reference: "창세기 46:3", text: "애굽으로 내려가기를 두려워하지 말라." } },
+  { src: "/images/goshen-2-color-v35.webp", alt: "김강산님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김강산", scripture: "창세기 46-47장", verse: { reference: "창세기 46:4", text: "내가 너와 함께 애굽으로 내려가겠고 반드시 너를 인도하여 다시 올라올 것이며." } },
+  { src: "/images/goshen-kim-sunsim.jpg", alt: "김선심님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김선심", scripture: "창세기 46-47장", verse: { reference: "창세기 47:6", text: "애굽 땅이 당신 앞에 있으니 땅의 좋은 곳에 당신의 아버지와 형들이 거주하게 하소서." } },
+  { src: "/images/goshen-4.webp", alt: "김민경님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김민경", scripture: "창세기 46-47장", verse: { reference: "창세기 47:12", text: "요셉이 그의 아버지와 형들과 아버지의 온 집에 그 식구를 따라 먹을 것을 주어 봉양하였더라." } },
+  { src: "/images/goshen-kim-cheonga.jpg", alt: "김청아님의 고센의 대지 참여 작품", title: "고센의 대지", artist: "김청아", scripture: "창세기 46-47장", verse: { reference: "창세기 47:27", text: "이스라엘 족속이 애굽 고센 땅에 거주하며 거기서 생업을 얻어 생육하고 번성하였더라." } },
 ] satisfies Work[];
 
 const seaWorks = [
@@ -98,7 +98,7 @@ const augustWorks = [
     alt: "주황빛 배경과 짙은 푸른 나뭇잎을 그린 김선심님의 푸른 그늘 작품",
     title: "푸른 그늘",
     artist: "김선심",
-    scripture: "이사야 28–35장",
+    scripture: "이사야 28-35장",
     verse: {
       reference: "이사야 25:4",
       text: "폭풍 중의 피난처시며 폭양을 피하는 그늘이 되셨사오니.",
@@ -109,7 +109,7 @@ const augustWorks = [
     alt: "노을빛 들판과 두 그루 나무를 그린 김청아님의 푸른 그늘 작품",
     title: "푸른 그늘",
     artist: "김청아",
-    scripture: "이사야 28–35장",
+    scripture: "이사야 28-35장",
     verse: {
       reference: "이사야 32:18",
       text: "내 백성이 화평한 집과 안전한 거처와 조용히 쉬는 곳에 있으려니와.",
@@ -120,7 +120,7 @@ const augustWorks = [
     alt: "붉은 숲과 길게 드리운 푸른 그림자를 그린 오한결님의 푸른 그늘 작품",
     title: "푸른 그늘",
     artist: "오한결",
-    scripture: "이사야 28–35장",
+    scripture: "이사야 28-35장",
     verse: {
       reference: "이사야 32:2",
       text: "또 그 사람은 광풍을 피하는 곳, 폭우를 가리는 곳 같을 것이며 마른 땅에 냇물 같을 것이며 곤비한 땅에 큰 바위 그늘 같으리니.",
@@ -210,13 +210,13 @@ const septemberWorks = [
 ] satisfies Work[];
 
 const octoberWorks = [
-  { src: "/images/october-kim-minkyung.jpg", width: 988, height: 708, alt: "김민경님의 노란 들판과 짙은 초록색 경계가 겹겹이 이어지는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김민경", scripture: "야고보서 1–5장", verse: { reference: "야고보서 1:3", text: "이는 너희 믿음의 시련이 인내를 만들어 내는 줄 너희가 앎이라" } },
-  { src: "/images/october-kim-sunsim.jpg", width: 2048, height: 1440, alt: "김선심님의 깊은 파랑과 밝은 노랑이 대비되는 계단식 들판, 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김선심", scripture: "야고보서 1–5장", verse: { reference: "야고보서 1:8", text: "두 마음을 품어 모든 일에 정함이 없는 자로다" } },
-  { src: "/images/october-kim-cheonga.jpg", width: 2048, height: 1364, alt: "김청아님의 밝은 하늘 아래 연둣빛 언덕과 작은 붉은 색점이 놓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김청아", scripture: "야고보서 1–5장", verse: { reference: "야고보서 3:18", text: "화평하게 하는 자들은 화평으로 심어 의의 열매를 거두느니라" } },
-  { src: "/images/october-ryu-gwangryul.jpg", width: 2048, height: 1440, alt: "류광률님의 옅은 노랑과 초록, 붉은 흙빛이 여러 겹 쌓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "류광률", scripture: "야고보서 1–5장", verse: { reference: "야고보서 5:8", text: "너희도 길이 참고 마음을 굳건하게 하라" } },
-  { src: "/images/october-oh-hangyeol.jpg", width: 2048, height: 1407, alt: "오한결님의 차분한 노랑과 청록색 경계가 층층이 남아 있는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "오한결", scripture: "야고보서 1–5장", verse: { reference: "야고보서 4:8", text: "두 마음을 품은 자들아 마음을 성결하게 하라" } },
-  { src: "/images/october-lee-youngsook.jpg", width: 2048, height: 1435, alt: "이영숙님의 노란 바탕에 길과 돌담처럼 분명한 푸른 선이 이어지는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "이영숙", scripture: "야고보서 1–5장", verse: { reference: "야고보서 2:22", text: "믿음이 그의 행함과 함께 일하고 행함으로 믿음이 온전하게 되었느니라" } },
-  { src: "/images/october-hwang-yujeong.jpg", width: 2048, height: 1387, alt: "황유정님의 노란 들판에 초록색 구획과 붉은 열매 같은 색면이 놓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "황유정", scripture: "야고보서 1–5장", verse: { reference: "야고보서 5:7", text: "농부가 땅에서 나는 귀한 열매를 바라고 길이 참아 이른 비와 늦은 비를 기다리나니" } },
+  { src: "/images/october-kim-minkyung.jpg", width: 988, height: 708, alt: "김민경님의 노란 들판과 짙은 초록색 경계가 겹겹이 이어지는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김민경", scripture: "야고보서 1-5장", verse: { reference: "야고보서 1:3", text: "이는 너희 믿음의 시련이 인내를 만들어 내는 줄 너희가 앎이라" } },
+  { src: "/images/october-kim-sunsim.jpg", width: 2048, height: 1440, alt: "김선심님의 깊은 파랑과 밝은 노랑이 대비되는 계단식 들판, 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김선심", scripture: "야고보서 1-5장", verse: { reference: "야고보서 1:8", text: "두 마음을 품어 모든 일에 정함이 없는 자로다" } },
+  { src: "/images/october-kim-cheonga.jpg", width: 2048, height: 1364, alt: "김청아님의 밝은 하늘 아래 연둣빛 언덕과 작은 붉은 색점이 놓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "김청아", scripture: "야고보서 1-5장", verse: { reference: "야고보서 3:18", text: "화평하게 하는 자들은 화평으로 심어 의의 열매를 거두느니라" } },
+  { src: "/images/october-ryu-gwangryul.jpg", width: 2048, height: 1440, alt: "류광률님의 옅은 노랑과 초록, 붉은 흙빛이 여러 겹 쌓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "류광률", scripture: "야고보서 1-5장", verse: { reference: "야고보서 5:8", text: "너희도 길이 참고 마음을 굳건하게 하라" } },
+  { src: "/images/october-oh-hangyeol.jpg", width: 2048, height: 1407, alt: "오한결님의 차분한 노랑과 청록색 경계가 층층이 남아 있는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "오한결", scripture: "야고보서 1-5장", verse: { reference: "야고보서 4:8", text: "두 마음을 품은 자들아 마음을 성결하게 하라" } },
+  { src: "/images/october-lee-youngsook.jpg", width: 2048, height: 1435, alt: "이영숙님의 노란 바탕에 길과 돌담처럼 분명한 푸른 선이 이어지는 두 마음의 고향 작품", title: "두 마음의 고향", artist: "이영숙", scripture: "야고보서 1-5장", verse: { reference: "야고보서 2:22", text: "믿음이 그의 행함과 함께 일하고 행함으로 믿음이 온전하게 되었느니라" } },
+  { src: "/images/october-hwang-yujeong.jpg", width: 2048, height: 1387, alt: "황유정님의 노란 들판에 초록색 구획과 붉은 열매 같은 색면이 놓인 두 마음의 고향 작품", title: "두 마음의 고향", artist: "황유정", scripture: "야고보서 1-5장", verse: { reference: "야고보서 5:7", text: "농부가 땅에서 나는 귀한 열매를 바라고 길이 참아 이른 비와 늦은 비를 기다리나니" } },
 ] satisfies Work[];
 
 function FixedHeader() {
@@ -364,10 +364,10 @@ export default function Home() {
 
         <section id="january" className="snap-panel month-panel split-image-panel january-panel" data-snap-panel data-month="01">
           <div className="month-copy compact-copy">
-            <p className="eyebrow">JANUARY / GENESIS 8—10</p>
+            <p className="eyebrow">JANUARY / GENESIS 8-10</p>
             <div className="month-number inline-number" aria-hidden="true">01</div>
             <h2>색채와 안식</h2>
-            <p className="scripture-label">창세기 8장-10장</p>
+            <p className="scripture-label">창세기 8-10장</p>
             <p className="feature-quote">
               색으로 말씀을 묵상하는 첫 아이디어가 ‘색채와 쉼’이라는 모임의 구상과 실행으로 이어졌다.
             </p>
@@ -437,10 +437,10 @@ export default function Home() {
 
         <section id="may" className="snap-panel month-panel may-panel" data-snap-panel data-month="05">
           <div className="month-copy may-copy">
-            <p className="eyebrow">MAY / GENESIS 46—47</p>
+            <p className="eyebrow">MAY / GENESIS 46-47</p>
             <div className="month-number inline-number" aria-hidden="true">05</div>
             <h2>고센의 대지</h2>
-            <p className="scripture-label">창세기 46~47장</p>
+            <p className="scripture-label">창세기 46-47장</p>
             <p className="feature-quote">
               이제 주권적인 보내심을 통해 하나님께서 마련하신 고센 땅을 밟으며 비로소 숨을 깊게
               내쉬는 파스텔톤의 이완을 경험한다.
@@ -499,10 +499,10 @@ export default function Home() {
 
         <section id="august" className="snap-panel month-panel split-image-panel august-panel" data-snap-panel data-month="08">
           <div className="month-copy compact-copy">
-            <p className="eyebrow">AUGUST / ISAIAH 28—35</p>
+            <p className="eyebrow">AUGUST / ISAIAH 28-35</p>
             <div className="month-number inline-number" aria-hidden="true">08</div>
             <h2>푸른 그늘</h2>
-            <p className="scripture-label">이사야 28–35장</p>
+            <p className="scripture-label">이사야 28-35장</p>
             <p className="feature-quote">
               빛의 단서는 그림자에 있다
             </p>
@@ -519,7 +519,7 @@ export default function Home() {
 
         <section id="september" className="snap-panel month-panel split-image-panel september-panel" data-snap-panel data-month="09">
           <div className="month-copy compact-copy">
-            <p className="eyebrow">SEPTEMBER / JUDGES 6–16</p>
+            <p className="eyebrow">SEPTEMBER / JUDGES 6-16</p>
             <div className="month-number inline-number" aria-hidden="true">09</div>
             <h2>하얀 안개</h2>
             <p className="scripture-label">사사기 6-16장</p>
@@ -537,10 +537,10 @@ export default function Home() {
 
         <section id="october" className="snap-panel month-panel split-image-panel october-panel" data-snap-panel data-month="10">
           <div className="month-copy compact-copy">
-            <p className="eyebrow">OCTOBER / JAMES 1–5</p>
+            <p className="eyebrow">OCTOBER / JAMES 1-5</p>
             <div className="month-number inline-number" aria-hidden="true">10</div>
             <h2>두 마음의 고향</h2>
-            <p className="scripture-label">야고보서 1–5장</p>
+            <p className="scripture-label">야고보서 1-5장</p>
             <p className="feature-quote">빛을 통해 전해지는 말씀이 아직 설득되지 않은 또 다른 마음을 기다린다.</p>
             <CoverActions essayHref="/essay/october" firstWorkHref="#october-work-1" />
           </div>
