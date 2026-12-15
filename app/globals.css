@@ -2071,32 +2071,14 @@ img {
   height: auto;
 }
 
-.article-photos-venue {
-  aspect-ratio: 396 / 136;
-}
-
-.article-photos-venue figure {
-  position: relative;
-  min-height: 0;
-}
-
-.article-photos-venue img {
-  position: absolute;
-  height: 100%;
-  object-position: 50% 36%;
-}
-
-.article-photos-venue figure:first-child {
-  background: #e8dbc6;
-}
-
-.article-photos-venue figure:first-child img {
-  object-position: 50% 70%;
-  opacity: .835;
-}
-
+.article-photos-inset,
 .article-photos-wide {
   display: block;
+}
+
+.article-photos-inset {
+  width: min(84%, 474px);
+  margin-inline: auto;
 }
 
 .article-photos figcaption,
@@ -3712,10 +3694,6 @@ img {
 @media (max-width: 820px) {
   .month-image.september-cover-image img {
     object-position: center;
-  }
-
-  .article-photos-venue {
-    aspect-ratio: 396 / 154;
   }
 
   .article-photos figcaption {

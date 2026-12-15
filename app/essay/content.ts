@@ -2,7 +2,7 @@ type EssayPhoto = { src: string; alt: string; width: number; height: number; cap
 
 export type EssayBlock = {
   type: "photos";
-  layout: "pair" | "venue" | "wide";
+  layout: "pair" | "inset" | "wide";
   photos: EssayPhoto[];
 } | {
   type: "paragraph" | "section" | "quote" | "sourceQuote" | "lines";
@@ -428,7 +428,7 @@ export const novemberEssay: EssayEntry = {
   index: "11",
   month: "NOVEMBER / 2026",
   title: "돌아오는 편지",
-  subtitle: "올해 모임을 마무리하며 · 전시와 달력, 그리고 성서유니온 강연 후기",
+  subtitle: "올해 모임을 마무리하며 · 전시와 달력, 그리고 강연 후기",
   scripture: "고린도후서 5-9장",
   date: "2026-11-17",
   excerpt: "바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다.",
@@ -447,9 +447,8 @@ export const novemberEssay: EssayEntry = {
     { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 준회원 훈련에서 색채와 쉼을 소개했다. 교회에서 전시를 하기 하루 전, 성서유니온 행사 둘째 날 [묵상의 사람들 2 · 묵상을 그리다]라는 주제 아래 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
     {
       type: "photos",
-      layout: "venue",
+      layout: "inset",
       photos: [
-        { src: "/images/november-venue.webp", width: 864, height: 1152, alt: "가을 나무 사이로 비에 젖은 길이 이어지는 행사장 전경" },
         { src: "/images/november-lecture.webp", width: 1750, height: 1120, alt: "성서유니온 준회원 훈련에서 색채와 쉼의 열두 작품을 소개하는 강연 현장" },
       ],
     },
