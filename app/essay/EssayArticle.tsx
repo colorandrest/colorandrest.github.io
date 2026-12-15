@@ -13,6 +13,7 @@ const exhibitionAnchors: Record<string, string> = {
   "08": "august",
   "09": "september",
   "10": "october",
+  "11": "november",
 };
 
 function InlineText({ text }: { text: string }) {
@@ -52,7 +53,10 @@ export default function EssayArticle({ entry }: { entry: EssayEntry }) {
             <p className="eyebrow">ESSAY / {entry.month}</p>
             <span className="article-number" aria-hidden="true">{entry.index}</span>
             <h1>{entry.title}</h1>
-            <p className="article-scripture">{entry.scripture}</p>
+            <p className="article-scripture">
+              {entry.scripture}
+              {entry.date && <> · <time dateTime={entry.date}>{entry.date.replace(/-/g, ".")}</time></>}
+            </p>
             <p className="article-cover-excerpt">{coverExcerpt}</p>
           </div>
           <figure className={`article-hero-image ${entry.coverImage ? "" : "article-hero-placeholder"} ${entry.index === "09" ? "september-cover-image" : ""} ${entry.index === "10" ? "october-cover-image" : ""}`}>
@@ -82,6 +86,18 @@ export default function EssayArticle({ entry }: { entry: EssayEntry }) {
           )}
 
           {entry.blocks.map((block, index) => {
+            if (block.type === "photos") {
+              return (
+                <div className={`article-photos article-photos-${block.layout}`} key={`photos-${index}`}>
+                  {block.photos.map(({ src, width, height, alt, caption }) => (
+                    <figure key={src}>
+                      <Image unoptimized src={src} width={width} height={height} alt={alt} />
+                      {caption && <figcaption>{caption}</figcaption>}
+                    </figure>
+                  ))}
+                </div>
+              );
+            }
             if (block.type === "section") {
               return <h2 key={`${block.type}-${index}`}>{block.text}</h2>;
             }

@@ -2042,6 +2042,64 @@ img {
   object-position: center;
 }
 
+.november-cover {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px;
+}
+
+.november-cover img {
+  min-height: 0;
+}
+
+.november-cover img:first-child {
+  object-position: 50% 57%;
+}
+
+.article-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
+  gap: 2.5%;
+  margin: 0 0 clamp(32px, 5vh, 56px);
+}
+
+.article-photos figure {
+  margin: 0;
+}
+
+.article-photos img {
+  height: auto;
+}
+
+.article-photos-venue {
+  aspect-ratio: 396 / 136;
+}
+
+.article-photos-venue figure {
+  position: relative;
+  min-height: 0;
+}
+
+.article-photos-venue img {
+  position: absolute;
+  height: 100%;
+  object-position: 50% 36%;
+}
+
+.article-photos-venue figure:first-child {
+  background: #e8dbc6;
+}
+
+.article-photos-venue figure:first-child img {
+  object-position: 50% 70%;
+  opacity: .835;
+}
+
+.article-photos-wide {
+  display: block;
+}
+
+.article-photos figcaption,
 .article-end-image figcaption {
   margin-top: 16px;
   color: var(--muted);
@@ -3654,6 +3712,57 @@ img {
 @media (max-width: 820px) {
   .month-image.september-cover-image img {
     object-position: center;
+  }
+
+  .article-photos-venue {
+    aspect-ratio: 396 / 154;
+  }
+
+  .article-photos figcaption {
+    margin-top: 9px;
+    font-size: 11px;
+  }
+
+  .november-panel .compact-copy {
+    padding-top: min(4vh, 24px);
+  }
+
+  .november-panel .feature-quote {
+    margin-top: 2.7vh;
+    padding-top: 1.6vh;
+  }
+
+  .november-panel .inline-number {
+    margin-top: 2vh;
+  }
+
+  .november-cover {
+    grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
+    grid-template-rows: minmax(0, 1fr);
+    height: min(42%, 78vw);
+  }
+
+  .november-cover img:first-child {
+    object-position: 34% 57%;
+  }
+
+  .november-cover img:last-child {
+    object-position: 79% 50%;
+  }
+}
+
+@media (max-width: 820px) and (max-height: 720px) {
+  .november-panel .month-copy h2 {
+    margin-top: 10px;
+    font-size: 32px;
+  }
+
+  .november-panel .inline-number {
+    font-size: 38px;
+  }
+
+  .november-panel .cover-actions {
+    margin-top: 12px;
   }
 }
 

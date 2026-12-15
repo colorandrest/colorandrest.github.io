@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import SnapController from "./components/SnapController";
 
-type MonthKey = "01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10";
+type MonthKey = "01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11";
 type RailKey = "00" | MonthKey;
 
 type Work = {
@@ -35,6 +35,7 @@ const monthLinks: { month: MonthKey; id: string }[] = [
   { month: "08", id: "august" },
   { month: "09", id: "september" },
   { month: "10", id: "october" },
+  { month: "11", id: "november" },
 ];
 
 const railLinks: { key: RailKey; id: string; ariaLabel: string }[] = [
@@ -342,7 +343,7 @@ export default function Home() {
               한 달에 한 번씩 성경의 한 장면을 묵상하며 공동체와 함께 그린 색채 활동을 기록합니다.
             </p>
             <div className="status-note">
-              <span className="issue-meta">VOL. 01 · ISSUE 10 · 2026</span>
+              <span className="issue-meta">VOL. 01 · ISSUE 11 · 2026</span>
               <span className="update-note">매월 새로운 이야기가 업데이트됩니다.</span>
             </div>
           </div>
@@ -551,6 +552,21 @@ export default function Home() {
         {octoberWorks.map((work, index) => (
           <ArtworkPanel key={work.src} month="10" index={index} work={work} />
         ))}
+
+        <section id="november" className="snap-panel month-panel split-image-panel november-panel" data-snap-panel data-month="11">
+          <div className="month-copy compact-copy">
+            <p className="eyebrow">NOVEMBER / 2 CORINTHIANS 5-9</p>
+            <div className="month-number inline-number" aria-hidden="true">11</div>
+            <h2>돌아오는 편지</h2>
+            <p className="scripture-label">고린도후서 5-9장</p>
+            <p className="feature-quote">바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다.</p>
+            <CoverActions essayHref="/essay/november" />
+          </div>
+          <figure className="month-image november-cover">
+            <Image unoptimized width={1152} height={1536} src="/images/november-exhibition.webp" alt="교회 로비에 전시된 색채와 쉼 작품들" />
+            <Image unoptimized width={1536} height={1152} src="/images/november-calendar.webp" alt="2027년 COLOR &amp; REST 달력의 표지와 마지막 장" />
+          </figure>
+        </section>
       </SnapController>
     </>
   );

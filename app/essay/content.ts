@@ -1,4 +1,10 @@
+type EssayPhoto = { src: string; alt: string; width: number; height: number; caption?: string };
+
 export type EssayBlock = {
+  type: "photos";
+  layout: "pair" | "venue" | "wide";
+  photos: EssayPhoto[];
+} | {
   type: "paragraph" | "section" | "quote" | "sourceQuote" | "lines";
   text: string;
 };
@@ -9,6 +15,7 @@ export type EssayEntry = {
   month: string;
   title: string;
   subtitle?: string;
+  date?: string;
   scripture: string;
   excerpt: string;
   guide?: { label?: string; text: string };
@@ -409,4 +416,66 @@ export const octoberEssay: EssayEntry = {
   ],
 };
 
-export const essays = [colorAndRest, orientationEssay, marchEssay, aprilEssay, goshenEssay, juneEssay, julyEssay, augustEssay, septemberEssay, octoberEssay];
+const novemberMixing = {
+  src: "/images/november-mixing.webp",
+  alt: "팔레트 위에서 섞이는 푸른색과 녹색 물감, 붓 두 자루",
+  width: 1536,
+  height: 1151,
+};
+
+export const novemberEssay: EssayEntry = {
+  slug: "november",
+  index: "11",
+  month: "NOVEMBER / 2026",
+  title: "돌아오는 편지",
+  subtitle: "올해 모임을 마무리하며 · 전시와 달력, 그리고 성서유니온 강연 후기",
+  scripture: "고린도후서 5-9장",
+  date: "2026-11-17",
+  excerpt: "바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다.",
+  coverImage: novemberMixing,
+  blocks: [
+    { type: "paragraph", text: "올해 색채와 쉼 모임을 마무리했다." },
+    { type: "paragraph", text: "한 해 동안 그린 그림은 교회 안에 전시하고 달력에도 실었다. 달력 표지에는 월간 매거진으로 이어지는 QR코드를 넣었다. 전시와 달력에 미처 담지 못한 그림들까지, 한 해의 작품과 그 바탕이 된 묵상 에세이를 지금 이 매거진에서 함께 볼 수 있도록 했다." },
+    {
+      type: "photos",
+      layout: "pair",
+      photos: [
+        { src: "/images/november-exhibition.webp", width: 1152, height: 1536, alt: "철망에 걸어 둔 그림들과 매거진 QR 안내문", caption: "교회 로비 전시." },
+        { src: "/images/november-calendar.webp", width: 1536, height: 1152, alt: "색채와 쉼 2026년의 기록이 담긴 마지막 장과 2027년 달력 표지", caption: "2027년 COLOR & REST 달력" },
+      ],
+    },
+    { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 준회원 훈련에서 색채와 쉼을 소개했다. 교회에서 전시를 하기 하루 전, 성서유니온 행사 둘째 날 [묵상의 사람들 2 · 묵상을 그리다]라는 주제 아래 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
+    {
+      type: "photos",
+      layout: "venue",
+      photos: [
+        { src: "/images/november-venue.webp", width: 864, height: 1152, alt: "가을 나무 사이로 비에 젖은 길이 이어지는 행사장 전경" },
+        { src: "/images/november-lecture.webp", width: 1750, height: 1120, alt: "성서유니온 준회원 훈련에서 색채와 쉼의 열두 작품을 소개하는 강연 현장" },
+      ],
+    },
+    { type: "paragraph", text: "강연을 준비하며 지난 한 해의 묵상을 다시 읽었다." },
+    { type: "paragraph", text: "마침 그때 고린도후서 5-9장을 묵상하고 있었다. 화목과 위로, 나눔으로 이어지는 그 흐름을 따라 올해의 활동을 돌아보았다." },
+    { type: "photos", layout: "wide", photos: [novemberMixing] },
+    { type: "section", text: "강연 개요" },
+    { type: "paragraph", text: "색채와 쉼은 색에 집중하며 쉼을 얻는 활동이다. 그리기 전에 색을 고르고, 색을 고르기 전에 내 마음과 감정, 곧 인식을 살핀다. 말씀을 바르게 읽는 일을 바탕으로 그 장면의 정서에 감각적으로 공감해 보는 것이다." },
+    { type: "paragraph", text: "물감은 물의 흐름을 타고 번지고, 서로 저항하며 섞이고, 마른 뒤 중첩된다. 비움을 뜻하는 여백에는 무게를 부여했다. 조색을 하며 마주하는 이런 물성은 공동체와도 닮아 있다. 서로 다른 색이 마찰과 번짐을 지나 예상하지 못한 색이 되듯, 공동체도 부대끼는 과정을 지나 함께 어울려 간다." },
+    { type: "paragraph", text: "창세기에서 모리아산을 오르던 이삭은 번제할 어린 양이 어디 있느냐고 묻는다. 그 장면에서 모리아산의 공기는 메마르고 건조한 톤이었다. 그리고 요한복음의 마지막 디베랴 호숫가의 숯불을 지나 다시 창세기의 모리아산으로 돌아왔다. 이 과정에서 호숫가의 온기를 품은 습한 바람이 모리아산 기슭을 타고 올라오는 듯했다. 또 다른 장면인 요셉이 팔려가던 길에서는 상인들이 싣고 가던 몰약의 향기가 사막의 열풍과 함께 진하게 느껴졌다." },
+    { type: "sourceQuote", text: "“말씀을 감각적으로 기억한다는 것은, 말씀의 내용을 머리로 또렷하게 떠올리기 어려운 순간에도 색이나 향기 같은 감각이 그 말씀을 다시 떠올리는 단서가 될 수 있다는 의미라고 생각합니다.”\n강연 원고 중" },
+    { type: "section", text: "1. 화목" },
+    { type: "quote", text: "“우리를 자기와 화목하게 하시고 또 우리에게 화목하게 하는 직분을 주셨으니”\n(고린도후서 5:18)" },
+    { type: "paragraph", text: "행사 막바지에 참석한 나로서는 처음 보는 분들이 많았다. 그런데 모두 말씀을 묵상하는 사람들이라는 것을 알고 모인 자리여서인지, 곧 같은 고향 사람과 다르지 않다는 생각이 들었다. 하나님의 형상을 따라 지음받은 태초의 고향을 품고, 말씀을 통해 그 자리를 기억하며 돌아가려는 사람들 사이에 어떤 유대가 있었던 것 같다." },
+    { type: "paragraph", text: "강연 초반에 이런 생각을 나누었다. 이어서 색채와 쉼에서 그린 여러 장면을 소개하고, 마지막에는 야고보가 어린 시절을 보낸 고향 나사렛 어귀의 경작지 풍경을 함께 감상했다." },
+    { type: "section", text: "2. 위로" },
+    { type: "quote", text: "“그가 너희에게서 받은 그 위로로 위로하고”\n(고린도후서 7:7)" },
+    { type: "paragraph", text: "바울은 고린도 교회에 편지를 보내고 그들의 반응을 기다렸다. 하나님은 디도를 통해 낙심한 바울을 위로하셨다. 디도 자신이 고린도 교회에서 위로를 받고, 그들의 애통함과 회개의 소식을 가지고 왔다. 바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다." },
+    { type: "paragraph", text: "강연을 마친 뒤 돌아온 반응에서도 비슷한 일을 경험했다. 색채학과 감정의 관계가 흥미로웠다는 이야기, 함께 그림을 그리는 활동에 관심이 생겼다는 이야기를 들으며 내가 전한 말이 어떻게 닿았는지 알 수 있었다. 많은 작품을 빠르게 소개하다 보니 그림 한 점 한 점을 충분히 감상할 여유가 없었다는 아쉬움도 남았다. 하지만 한 장면을 충분히 감상하며 묵상할 시간을 기약했다." },
+    { type: "lines", text: "말씀을 정리하고 전한 뒤 다시 받은 반응에는,\n내가 전했던 이야기를 되돌려 받는 듯한 위로가 있었다." },
+    { type: "section", text: "3. 나눔" },
+    { type: "quote", text: "“이 봉사의 직무가 성도들의 부족한 것을 보충할 뿐 아니라 사람들이 하나님께 드리는 많은 감사로 말미암아 넘쳤느니라”\n(고린도후서 9:12)" },
+    { type: "paragraph", text: "처음 색채와 쉼을 시작할 때에는 약간의 빚진 마음도 있었다. 다른 사람들의 수고와 도움을 누리며 살아왔기에, 나의 상황에서 할 수 있는 일이 무엇일지 생각했다. 돌아보면 이 활동을 통해 내가 받은 것이 더 많았다. 말씀을 더 깊이 궁금해하고 상상하며 그 이야기를 나누는 일이 즐거웠고, 예상하지 못한 만남과 도움, 회복과 새로운 비전도 생겨났다." },
+    { type: "paragraph", text: "늘 하던 개인 묵상에서 시작된 일이 여러 사람의 그림과 기억으로 이어졌고, 다시 공동체 묵상의 경험으로 내게 돌아왔다." },
+    { type: "paragraph", text: "고린도후서 5-9장을 읽으며 하나님께 받은 은혜가 화목과 위로, 나눔과 감사로 이어지는 관계를 생각한다. 올해의 모임을 마무리하고 그 이야기를 전하고 돌아온 지금, 나 또한 위로받고 다른 사람을 위로할 수 있는 사람이 되어 가고 있음을 느낀다. 말씀으로 연결된 공동체가 있음에 하나님께 감사를 전한다." },
+  ],
+};
+
+export const essays = [colorAndRest, orientationEssay, marchEssay, aprilEssay, goshenEssay, juneEssay, julyEssay, augustEssay, septemberEssay, octoberEssay, novemberEssay];
