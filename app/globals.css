@@ -3701,11 +3701,21 @@ img {
     font-size: 11px;
   }
 
+  .november-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
   .november-panel .compact-copy {
+    flex: none;
+    align-self: stretch;
+    height: auto;
     padding-top: min(4vh, 24px);
   }
 
   .november-panel .feature-quote {
+    display: block;
     margin-top: 2.7vh;
     padding-top: 1.6vh;
   }
@@ -3717,7 +3727,10 @@ img {
   .november-cover {
     grid-template-columns: minmax(0, 9fr) minmax(0, 16fr);
     grid-template-rows: minmax(0, 1fr);
-    height: min(42%, 78vw);
+    position: static;
+    min-height: 0;
+    height: min(42svh, 78vw);
+    margin-top: auto;
   }
 
   .november-cover img:first-child {
