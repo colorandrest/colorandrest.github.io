@@ -445,7 +445,7 @@ export const novemberEssay: EssayEntry = {
       ],
     },
     { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 색채와 쉼을 소개할 기회가 있었다." },
-    { type: "paragraph", text: "준회원 훈련 둘째 날, [묵상의 사람들 2 · 묵상을 그리다] 순서를 맡아 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
+    { type: "paragraph", text: "성서유니온 준회원 훈련 둘째 날, [묵상의 사람들 2 · 묵상을 그리다] 순서를 맡아 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
     { type: "paragraph", text: "강연을 준비하며 지난 한 해의 묵상을 다시 읽었다." },
     { type: "paragraph", text: "마침 그때 고린도후서 5-9장을 묵상하고 있었다. 화목과 위로, 나눔으로 이어지는 그 흐름을 따라 올해의 활동을 돌아보았다." },
     { type: "section", text: "강연 개요" },
