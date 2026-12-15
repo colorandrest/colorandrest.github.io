@@ -444,7 +444,8 @@ export const novemberEssay: EssayEntry = {
         { src: "/images/november-calendar.webp", width: 1536, height: 1152, alt: "색채와 쉼 2026년의 기록이 담긴 마지막 장과 2027년 달력 표지", caption: "2027년 COLOR & REST 달력" },
       ],
     },
-    { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 준회원 훈련에서 색채와 쉼을 소개했다. 교회에서 전시를 하기 하루 전, 성서유니온 행사 둘째 날 [묵상의 사람들 2 · 묵상을 그리다]라는 주제 아래 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
+    { type: "paragraph", text: "이 무렵 성서유니온의 초청으로 색채와 쉼을 소개할 기회가 있었다." },
+    { type: "paragraph", text: "준회원 훈련 둘째 날, [묵상의 사람들 2 · 묵상을 그리다] 순서를 맡아 [색으로 접근한 묵상: 색채와 쉼]이라는 제목으로 강연했다." },
     {
       type: "photos",
       layout: "inset",
