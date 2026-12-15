@@ -559,7 +559,7 @@ export default function Home() {
             <div className="month-number inline-number" aria-hidden="true">11</div>
             <h2>돌아오는 편지</h2>
             <p className="scripture-label">고린도후서 5-9장</p>
-            <p className="feature-quote">바울이 보낸 편지가 그 편지를 읽은 사람들의 소식이 되어 돌아왔다.</p>
+            <p className="feature-quote">묵상에서 시작된 이야기가 여러 사람의 그림과 기억이 되어 돌아왔다.</p>
             <CoverActions essayHref="/essay/november" />
           </div>
           <figure className="month-image november-cover">
