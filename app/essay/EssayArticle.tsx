@@ -85,9 +85,12 @@ export default function EssayArticle({ entry }: { entry: EssayEntry }) {
           {entry.blocks.map((block, index) => {
             if (block.type === "dateline") {
               return (
-                <time className="article-dateline" dateTime={block.date} key={index}>
-                  {new Date(block.date).toLocaleDateString("ko-KR", { dateStyle: "long", timeZone: "UTC" })}
-                </time>
+                <div className="article-dateline" key={index}>
+                  <time dateTime={block.date}>
+                    {new Date(block.date).toLocaleDateString("ko-KR", { dateStyle: "long", timeZone: "UTC" })}
+                  </time>
+                  {block.note && <> <span>{block.note}</span></>}
+                </div>
               );
             }
             if (block.type === "photos") {

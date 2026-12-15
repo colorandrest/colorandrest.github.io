@@ -2027,6 +2027,11 @@ img {
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 1.8;
   text-align: right;
+  word-break: keep-all;
+}
+
+.article-dateline span {
+  display: inline-block;
 }
 
 .article-end-image {
